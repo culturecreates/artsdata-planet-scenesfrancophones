@@ -14577,6 +14577,22 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16277",
+        "url": "https://scenesfrancophones.ca/artistes/dominique-lalonde",
+        "name": "Dominique Lalonde"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/marcher-linfini-961",
         "name": "Marcher à l'infini",
@@ -88193,68 +88209,6 @@
     "@graph": [
       {
         "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/patrice-lecuyer-apres-seulement-32-ans-dabsence-sur-scene-14621",
-        "name": "Patrice L'Ecuyer  - Après seulement 32 ans d'absence sur scène",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Patrice L’Ecuyer présente son tout premier one-man-show intitulé Après seulement 32 ans d’absence sur scène. L’humour a toujours occupé une grande place dans sa carrière, que ce soit dans les Bye Bye (comédien dans quatorze éditions!), L’Ecuyer, Prière de ne pas envoyer de fleurs, les galas Juste pour Rire et ComediHa! ou encore le spectacle Merci beaucoup. Mais aujourd’hui, l’animateur chéri depuis trois décennies s’attaque seul à la scène pour la toute première fois!\r\n\r\nAu fil de sa carrière, Patrice a toujours été discret sur sa vie, même s’il a vécu des situations hors du commun tant avec ses proches qu’avec de grandes personnalités… mais sur scène, il va tout dévoiler! Flash-back sur sa vie, sa carrière, ses rencontres : à travers un impressionnant flot d’anecdotes remplies d’autodérision, Patrice déploie son immense talent comique. Ancienne star de la LNI (et l’un des joueurs les plus punis!), il a maintenant toute la liberté qu’il faut pour faire rire, surprendre et se mettre à nu sans se sentir coupable. Son talent de conteur, son charisme et ses propos surprenants feront de son spectacle un incontournable de la scène humoristique québécoise.",
-        "startDate": "2026-04-11T19:30:00-03:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/14621",
-        "location": {
-          "@type": "Place",
-          "name": "Théâtre Bernard Poirier",
-          "url": "https://scenesfrancophones.ca/node/468",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "715",
-              "rue Priestman"
-            ],
-            "addressLocality": "Fredericton",
-            "addressRegion": "NB",
-            "postalCode": "E3B 5W7",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "45.941773",
-            "longitude": "-66.651817"
-          },
-          "@id": "https://scenesfrancophones.ca/id/468"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://ccsa.tuxedobillet.com/main/patrice-lecuyer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/38",
-          "name": "Centre communautaire Sainte-Anne",
-          "url": "https://scenesfrancophones.ca/diffuseurs/centre-communautaire-sainte-anne"
-        },
-        "performer": [
-          {
-            "@type": "Thing",
-            "@id": "https://scenesfrancophones.ca/id/14619",
-            "url": "https://scenesfrancophones.ca/artistes/patrice-lecuyer-0",
-            "name": "Patrice L'Ecuyer",
-            "schema_organization_additional_type": [
-              "http://dbpedia.org/ontology/Agent",
-              "http://xmlns.com/foaf/0.1/Agent",
-              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/theatre-lescaouette-letrange-voyage-de-balthazar-blanchard-14623",
         "name": "théâtre l'Escaouette - L'étrange voyage de Balthazar Blanchard",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -91439,7 +91393,7 @@
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "description": "Dans Si elle, Céleste nous livre un spectacle vibrant, à la fois lumineux et profondément humain. À travers ses chansons, elle incarne une femme forte, tout en dévoilant les multiples facettes d’une fragilité assumée. Elle nous invite à naviguer avec elle les bouleversements de la maternité, les remises en question et la douceur brute des nouvelles étapes de la vie.\r\n\r\nPortée par une présence scénique sincère et une voix riche en émotions, Céleste crée un moment de partage unique : un spectacle rempli d’énergie, de douceur et de vérité, où l’on rit, où l’on ressent, où l’on se reconnaît.",
-        "startDate": "2026-11-07T08:00:00-04:00",
+        "startDate": "2026-11-08T08:00:00-04:00",
         "isAccessibleForFree": "True",
         "@id": "https://scenesfrancophones.ca/id/15670",
         "location": {
@@ -95362,6 +95316,121 @@
             "@id": "https://scenesfrancophones.ca/id/10011",
             "url": "https://scenesfrancophones.ca/artistes/zale-seck",
             "name": "Zale Seck"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/dominique-lalonde-16279",
+        "name": "Dominique Lalonde",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Expérience d'atelier fondamental avec Dominique Lalonde - Mois national de l'histoire autochtone",
+        "startDate": "2027-06-06T14:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16279",
+        "location": {
+          "@type": "Place",
+          "name": "Salle Rolland Desroches",
+          "url": "https://scenesfrancophones.ca/node/1065",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "63 rue Main",
+            "addressLocality": "Penetanguishene",
+            "addressRegion": "ON",
+            "postalCode": "L9M 2G3",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "44.769711",
+            "longitude": "-79.934351"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1065"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://events.digibot.ca/event/9749/22961568",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/88",
+          "name": "La Clé",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cle"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16277",
+            "url": "https://scenesfrancophones.ca/artistes/dominique-lalonde",
+            "name": "Dominique Lalonde",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/lgs-16281",
+        "name": "LGS",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "LGS revient présenter son tout nouvel album, simplement intitulé LGS. À travers ce nouveau spectacle c'est 3 ans de nouvelles chansons qui seront présentées. Sur scène, Michel Bénac au chant, Jean Philippe en multi-instrumentiste et Arnaldo aux platines et à la danse, proposent un spectacle au groove imparable, qui donne l'envie de danser dès les premières notes. Des rythmes funk alliés au son des années 80 vont séduire les jeunes comme les moins jeunes, qui seront pris dans cette folie.",
+        "startDate": "2027-06-20T13:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16281",
+        "location": {
+          "@type": "Place",
+          "name": "Juno Beach Mess",
+          "url": "https://scenesfrancophones.ca/node/16280",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "147",
+              "201 Falaise Rd building t"
+            ],
+            "addressLocality": "Borden",
+            "addressRegion": "ON",
+            "postalCode": "L3W 0V7",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "44.281681",
+            "longitude": "-79.901787"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16280"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/88",
+          "name": "La Clé",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cle"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/239",
+            "url": "https://scenesfrancophones.ca/artistes/lgs",
+            "name": "LGS"
           }
         ]
       }
@@ -102185,6 +102254,33 @@
           "longitude": "-79.405258"
         },
         "@id": "https://scenesfrancophones.ca/id/16269"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16280",
+        "name": "Juno Beach Mess",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": [
+            "147",
+            "201 Falaise Rd building t"
+          ],
+          "addressLocality": "Borden",
+          "addressRegion": "ON",
+          "postalCode": "L3W 0V7",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "44.281681",
+          "longitude": "-79.901787"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16280"
       }
     ]
   },
