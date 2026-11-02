@@ -14593,6 +14593,28 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16284",
+        "url": "https://scenesfrancophones.ca/artistes/steve-biko",
+        "name": "Steve Biko"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16286",
+        "url": "https://scenesfrancophones.ca/artistes/elise-deguire",
+        "name": "Elise Deguire"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/marcher-linfini-961",
         "name": "Marcher à l'infini",
@@ -90430,67 +90452,6 @@
     "@graph": [
       {
         "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/facheux-theatre-moliere-dans-le-parc-15008",
-        "name": "Fâcheux Théâtre - Molière dans le parc",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Agnès est une jeune femme maintenue dès son plus jeune âge en retrait de la vie sociale. C’est qu’Arnolphe, homme d’âge mûr chargé de son éducation, l’a volontairement soustraite à toute influence extérieure pour se garantir une épouse docile et assez idiote pour lui rester fidèle et lui obéir. Jusqu’au jour où Agnès rencontre le jeune Horace…\r\n\r\nÉcrite en alexandrins par Molière, cette version sera adaptée en prose par Sylvain Sabatié afin de faire écho aux enjeux sociaux de notre époque.",
-        "startDate": "2026-08-02T15:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/15008",
-        "location": {
-          "@type": "Place",
-          "name": [
-            "Town Park",
-            "Gananoque"
-          ],
-          "url": "https://scenesfrancophones.ca/node/15007",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "K7G 1E9",
-            "addressLocality": "Gananoque",
-            "addressRegion": "ON",
-            "postalCode": "K7G 1E9",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "44.328616",
-            "longitude": "-76.165006"
-          },
-          "@id": "https://scenesfrancophones.ca/id/15007"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/68",
-          "name": "Centre culturel Frontenac",
-          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-frontenac"
-        },
-        "performer": [
-          {
-            "@type": "Thing",
-            "@id": "https://scenesfrancophones.ca/id/10899",
-            "url": "https://scenesfrancophones.ca/artistes/facheux-theatre",
-            "name": "Fâcheux Théâtre",
-            "schema_organization_additional_type": [
-              "http://dbpedia.org/ontology/Agent",
-              "http://xmlns.com/foaf/0.1/Agent",
-              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/chris-giguere-15011",
         "name": "Chris Giguère",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -95431,6 +95392,389 @@
             "@id": "https://scenesfrancophones.ca/id/239",
             "url": "https://scenesfrancophones.ca/artistes/lgs",
             "name": "LGS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16293",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/affiche%20LLCJ%20au%20CCFM.jpg?itok=fwJw3wZH",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-11-15T19:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16293",
+        "location": {
+          "@type": "Place",
+          "name": "Centre culturel franco-manitobain",
+          "url": "https://scenesfrancophones.ca/node/12241",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "340",
+              "boulevard Provencher"
+            ],
+            "addressLocality": "Winnipeg",
+            "addressRegion": "MB",
+            "postalCode": "R2H0G7",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.893891",
+            "longitude": "-97.114173"
+          },
+          "@id": "https://scenesfrancophones.ca/id/12241"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://ccfm.mb.ca/events/coup-de-coeur-francophone-jocelyne-baribeau-la-legende-de-calamity-jane/",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/105",
+          "name": "Centre culturel franco-manitobain (CCFM)",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-franco-manitobain-ccfm"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16294",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/Affiche%20LLCJ%20toutes%20les%20dates%2C%202026.jpg?itok=R973c2_J",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-11-27T19:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16294",
+        "location": {
+          "@type": "Place",
+          "name": "Le Bistro",
+          "url": "https://scenesfrancophones.ca/node/7697",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "3850",
+              "rue Hillsdale"
+            ],
+            "addressLocality": "Regina",
+            "addressRegion": "SK",
+            "postalCode": "S4S 7J5",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "50.41758",
+            "longitude": "-104.602361"
+          },
+          "@id": "https://scenesfrancophones.ca/id/7697"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.acfr.ca/freepage.php?page=411&keepQueryString=1&directEvent=showForm&categorie_evenement=5&evenements_id_link=20",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/109",
+          "name": "Association communautaire fransaskoise de Regina (ACFR)",
+          "url": "https://scenesfrancophones.ca/diffuseurs/association-communautaire-fransaskoise-de-regina-acfr"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16295",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/Affiche%20LLCJ%20toutes%20les%20dates%2C%202026.jpg?itok=R973c2_J",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-11-28T19:30:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16295",
+        "location": {
+          "@type": "Place",
+          "name": "Église Domrémy",
+          "url": "https://scenesfrancophones.ca/node/16291",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "2",
+              "avenue Domrémy"
+            ],
+            "addressLocality": "Domrémy",
+            "addressRegion": "SK",
+            "postalCode": "S0K 0B1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "52.787883",
+            "longitude": "-105.728308"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16291"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/115",
+          "name": "Centre francophone BDS Inc. ",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-francophone-bds-inc"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16296",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/Affiche%20LLCJ%20toutes%20les%20dates%2C%202026.jpg?itok=R973c2_J",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-11-29T18:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16296",
+        "location": {
+          "@type": "Place",
+          "name": "École Valois",
+          "url": "https://scenesfrancophones.ca/node/12227",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "449",
+              "10 rue E"
+            ],
+            "addressLocality": "Prince Albert",
+            "addressRegion": "SK",
+            "postalCode": "S6V 0Z5",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "53.20378",
+            "longitude": "-105.743421"
+          },
+          "@id": "https://scenesfrancophones.ca/id/12227"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/120",
+          "name": "Société canadienne-française de Prince Albert (SCFPA)",
+          "url": "https://scenesfrancophones.ca/diffuseurs/societe-canadienne-francaise-de-prince-albert-scfpa"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16297",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/Affiche%20LLCJ%20toutes%20les%20dates%2C%202026.jpg?itok=R973c2_J",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-12-04T19:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16297",
+        "location": {
+          "@type": "Place",
+          "name": "Champêtre County",
+          "url": "https://scenesfrancophones.ca/node/16292",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "CP42",
+            "addressLocality": "St-Denis",
+            "addressRegion": "SK",
+            "postalCode": "S0K 3W0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "52.512591",
+            "longitude": "-106.422071"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16292"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/4158",
+          "name": "Association communautaire fransaskoise de la Trinité",
+          "url": "https://scenesfrancophones.ca/diffuseurs/association-communautaire-fransaskoise-de-la-trinite"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-legende-de-calamity-jane-avant-laurore-16298",
+        "name": "La légende de Calamity Jane - Avant l'Aurore",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-10/Affiche%20LLCJ%20toutes%20les%20dates%2C%202026.jpg?itok=R973c2_J",
+          "width": "430",
+          "height": "430",
+          "creditText": "Clément Desjardins"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Les soeurs Annette et Michelle Campagne , accompagnée d'André Lavergne, reviennent avec un nouveau spectacle. Mettant en scène le tout récent album Avant l'Aurore, le spectacle met de l'avant les harmonies vocales incomparables des soeurs campagne, enrobées d'un imaginaire hors-la-loi et baignées du soleil des prairies canadiennes.\r\n\r\nÀ mi-chemin entre le country de bandit et le western-alternatif, le groupe La légende de Calamity Jane évoque en chanson toute la poussière, l’ardeur et la survie du glorieux temps des Saloons et tire son chapeau à Calamity Jane!",
+        "startDate": "2026-12-05T19:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16298",
+        "location": {
+          "@type": "Place",
+          "name": "Centre culturel Maillard",
+          "url": "https://scenesfrancophones.ca/node/7695",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "133",
+              "5e avenue Est"
+            ],
+            "addressLocality": "Gravelbourg",
+            "addressRegion": "SK",
+            "postalCode": "S0H 1X0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.876836",
+            "longitude": "-106.554803"
+          },
+          "@id": "https://scenesfrancophones.ca/id/7695"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/117",
+          "name": "Association communautaire fransaskoise de Gravelbourg (ACFG)",
+          "url": "https://scenesfrancophones.ca/diffuseurs/association-communautaire-fransaskoise-de-gravelbourg-acfg"
+        },
+        "performer": [
+          {
+            "@type": "PerformingGroup",
+            "@id": "https://scenesfrancophones.ca/id/233",
+            "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
+            "name": "La légende de Calamity Jane"
           }
         ]
       }
@@ -102281,6 +102625,57 @@
           "longitude": "-79.901787"
         },
         "@id": "https://scenesfrancophones.ca/id/16280"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16291",
+        "name": "Église Domrémy",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": [
+            "2",
+            "avenue Domrémy"
+          ],
+          "addressLocality": "Domrémy",
+          "addressRegion": "SK",
+          "postalCode": "S0K 0B1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "52.787883",
+          "longitude": "-105.728308"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16291"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16292",
+        "name": "Champêtre County",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "CP42",
+          "addressLocality": "St-Denis",
+          "addressRegion": "SK",
+          "postalCode": "S0K 3W0",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "52.512591",
+          "longitude": "-106.422071"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16292"
       }
     ]
   },
