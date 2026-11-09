@@ -14615,6 +14615,54 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16300",
+        "url": "https://scenesfrancophones.ca/artistes/yan-beaudregard",
+        "name": "Yan Beaudregard"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16303",
+        "url": "https://scenesfrancophones.ca/artistes/yan-beaudregard-0",
+        "name": "Yan Beaudregard"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16306",
+        "url": "https://scenesfrancophones.ca/artistes/yan-beaudregard-1",
+        "name": "Yan Beaudregard"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/marcher-linfini-961",
         "name": "Marcher à l'infini",
@@ -16199,7 +16247,7 @@
         "@id": "https://scenesfrancophones.ca/id/1084",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -35887,7 +35935,7 @@
         "@id": "https://scenesfrancophones.ca/id/7855",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -37990,7 +38038,7 @@
         "@id": "https://scenesfrancophones.ca/id/8123",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -38041,7 +38089,7 @@
         "@id": "https://scenesfrancophones.ca/id/8124",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -38093,7 +38141,7 @@
         "@id": "https://scenesfrancophones.ca/id/8127",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -39506,7 +39554,7 @@
         "@id": "https://scenesfrancophones.ca/id/8259",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -39640,7 +39688,7 @@
         "@id": "https://scenesfrancophones.ca/id/8266",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -50245,7 +50293,7 @@
         "@id": "https://scenesfrancophones.ca/id/9522",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -50610,7 +50658,7 @@
         "@id": "https://scenesfrancophones.ca/id/9809",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -50668,7 +50716,7 @@
         "@id": "https://scenesfrancophones.ca/id/9815",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -50857,7 +50905,7 @@
         "@id": "https://scenesfrancophones.ca/id/9967",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -52715,7 +52763,7 @@
         "@id": "https://scenesfrancophones.ca/id/10222",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -65552,7 +65600,7 @@
         "@id": "https://scenesfrancophones.ca/id/12004",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -65615,7 +65663,7 @@
         "@id": "https://scenesfrancophones.ca/id/12007",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -85578,7 +85626,7 @@
         "@id": "https://scenesfrancophones.ca/id/14328",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -85650,6 +85698,7 @@
         },
         "offers": {
           "@type": "Offer",
+          "url": "https://lacle.ca/activite/yao-en-spectacle/",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -85677,6 +85726,13 @@
         "url": "https://scenesfrancophones.ca/spectacles/jocelyn-sioui-fretillant-et-agile-14332",
         "name": "Jocelyn Sioui - Frétillant et agile",
         "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-11/_Photo%20titre-Fre%CC%81tillant%20et%20agile-%28cre%CC%81dit%29-Caroline%20Rousseau-Merveillie.jpg?itok=Ankd_FSy",
+          "width": "430",
+          "height": "430"
+        },
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "description": "Avec Frétillant et Agile, Jocelyn Sioui redonne vie à Auhaïtsic, un improbable héros wendat. Comment cet illustre inconnu, qui inspire la méfiance parmi les siens, parvient-il à sauver sa nation de l’extinction et à changer le cours de l’Histoire ? Marionnettiste aguerri et fabuleux conteur, Jocelyn Sioui s’amuse à sortir de l’ombre des personnages colorés, plus grands que nature. Auteur de Mononk Jules, qu’il a adapté pour la scène, Sioui sait qu’il faut se méfier de l’eau qui dort. Le spectacle Frétillant et Agile est tiré du conte du même nom, écrit par Jocelyn Sioui et publié par les Éditions Hannenorak.",
         "startDate": "2027-03-06T20:00:00-05:00",
@@ -85703,6 +85759,7 @@
         },
         "offers": {
           "@type": "Offer",
+          "url": "https://tprocob.ticketpro.ca/fr/pages/1706352214?aff=cob",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -85795,7 +85852,7 @@
         "@id": "https://scenesfrancophones.ca/id/14353",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -88857,7 +88914,7 @@
         "@id": "https://scenesfrancophones.ca/id/14647",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -88876,6 +88933,7 @@
         },
         "offers": {
           "@type": "Offer",
+          "url": "https://lacle.ca/activite/winterama-de-penetanguishene-avec-le-diable-a-cinq/",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -88963,7 +89021,7 @@
         "@id": "https://scenesfrancophones.ca/id/14650",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -88982,6 +89040,7 @@
         },
         "offers": {
           "@type": "Offer",
+          "url": "https://lacle.ca/activite/claire-ness-en-spectacle/",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -89009,6 +89068,13 @@
         "url": "https://scenesfrancophones.ca/spectacles/creations-vivo-patenteuses-14651",
         "name": "Créations In Vivo - PATENTEUSES",
         "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-11/2026_10_21_CIV__0199%20copie.jpg?itok=LZX7Qecy",
+          "width": "430",
+          "height": "430"
+        },
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "description": "Comédie musicale féministe, PATENTEUSES revisite avec humour le centenaire de La Patente, un ordre secret catholique masculin fondé en 1926 en Ontario français pour défendre le français entre hommes. Dans un style campy-country-pop, des femmes s’organisent autrement et transforment la tradition en fête collective, où elles font entendre leurs propres patentes. Entre cabaret rural, stand-up et satire politique, le spectacle célèbre une réécriture joyeuse, queer et intergénérationnelle du pouvoir. Parce qu’il est temps de faire du bruit autrement.",
         "startDate": "2027-05-08T20:00:00-04:00",
@@ -89035,6 +89101,7 @@
         },
         "offers": {
           "@type": "Offer",
+          "url": "https://tprocob.ticketpro.ca/fr/pages/1706352213?aff=cob",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -93033,383 +93100,6 @@
     "@graph": [
       {
         "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16203",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-12T08:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16203",
-        "location": {
-          "@type": "Place",
-          "name": "Centre des arts d'Edmundston",
-          "url": "https://scenesfrancophones.ca/node/521",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "82",
-              "rue Canada"
-            ],
-            "addressLocality": "Edmundston",
-            "addressRegion": "NB",
-            "postalCode": "E3V 1V5",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "47.363907",
-            "longitude": "-68.330138"
-          },
-          "@id": "https://scenesfrancophones.ca/id/521"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/41",
-          "name": "Le Centre des arts d’Edmundston",
-          "url": "https://scenesfrancophones.ca/diffuseurs/le-centre-des-arts-dedmundston"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16204",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-13T08:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16204",
-        "location": {
-          "@type": "Place",
-          "name": "Salle Multifonctionnelle Denis-Richard",
-          "url": "https://scenesfrancophones.ca/node/524",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "706",
-              "rue Principale"
-            ],
-            "addressLocality": "Petit-Rocher",
-            "addressRegion": "NB",
-            "postalCode": "E8J 1V1",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "47.77321",
-            "longitude": "-65.71659"
-          },
-          "@id": "https://scenesfrancophones.ca/id/524"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/54",
-          "name": "Société culturelle régionale Nepisiguit",
-          "url": "https://scenesfrancophones.ca/diffuseurs/societe-culturelle-regionale-nepisiguit"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16205",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-14T08:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16205",
-        "location": {
-          "@type": "Place",
-          "name": "Salle J.-Armand-Lavoie",
-          "url": "https://scenesfrancophones.ca/node/499",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "585",
-              "rue de l'Église"
-            ],
-            "addressLocality": "Tracadie",
-            "addressRegion": "NB",
-            "postalCode": "E1X 1G5",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "47.513245",
-            "longitude": "-64.920651"
-          },
-          "@id": "https://scenesfrancophones.ca/id/499"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/51",
-          "name": "Société culturelle des Tracadilles",
-          "url": "https://scenesfrancophones.ca/diffuseurs/societe-culturelle-des-tracadilles"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16206",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-20T08:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16206",
-        "location": {
-          "@type": "Place",
-          "name": "Bar Le Coude",
-          "url": "https://scenesfrancophones.ca/node/525",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "19",
-              "Av Antonine-Maillet"
-            ],
-            "addressLocality": "Moncton",
-            "addressRegion": "NB",
-            "postalCode": "E1A 3E9",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "46.105729",
-            "longitude": "-64.783756"
-          },
-          "@id": "https://scenesfrancophones.ca/id/525"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/45",
-          "name": "Université de Moncton - Campus de Moncton",
-          "url": "https://scenesfrancophones.ca/diffuseurs/universite-de-moncton-campus-de-moncton"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16207",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-19T08:00:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16207",
-        "location": {
-          "@type": "Place",
-          "name": "Théâtre Louis Vermeersch",
-          "url": "https://scenesfrancophones.ca/node/518",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "67",
-              "chemin Ragged Point"
-            ],
-            "addressLocality": "Saint-Jean",
-            "addressRegion": "NB",
-            "postalCode": "E2K 5C3",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "45.294095",
-            "longitude": "-66.116083"
-          },
-          "@id": "https://scenesfrancophones.ca/id/518"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/36",
-          "name": "Association régionale de la Communauté Francophone de Saint-Jean (ARCf)",
-          "url": "https://scenesfrancophones.ca/diffuseurs/association-regionale-de-la-communaute-francophone-de-saint-jean-arcf"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/jay-scott-toutes-les-rues-sont-silencieuses-16208",
-        "name": "Jay Scott - Toutes les rues sont silencieuses",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": {
-          "@type": "ImageObject",
-          "representativeOfPage": "True",
-          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-09/JAY_SCOTT_TLRSS_Affiche_Diffuseurs-scaled%20%281%29.jpg?itok=Jm-JL84A",
-          "width": "430",
-          "height": "430"
-        },
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Après le succès retentissant de Sa Plus Grande Première Tournée en 2021-2022, Jay Scøtt le Conquérant s’est lancé dans une tournée mondiale à grand déploiement à travers la province dans le cadre de son très garni Québec World Tour 2023-2024 pour ensuite annoncer son aventureuse tournée Chasse & Pêche de 5 festivals à l’été 2024. Automne 2024 et 2025, place à la tournée officielle de son 2e album en carrière : Toutes les rues sont silencieuses. Tout au long du spectacle, Jay Scøtt vous invite, armé de sa guitare, de son ukulélé, de son clavier et de ses séquences, dans son univers mélancolique aux rimes et mélodies vocales accrocheuses.  C’est dans un décor intime, chaleureux et une mise en scène imprévisible, frôlant la folie, que vous vivrez une expérience unique et authentique, teintée d’humour. Soyez prêts à chanter et entendre la simple histoire d'un autre humain à la poursuite du bonheur. À bonne franquette !  ",
-        "startDate": "2026-11-21T19:30:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/16208",
-        "location": {
-          "@type": "Place",
-          "name": "Théâtre Gilles Laplante",
-          "url": "https://scenesfrancophones.ca/node/10382",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "300 Beaverbrook Rd"
-            ],
-            "addressLocality": "Miramichi",
-            "addressRegion": "NB",
-            "postalCode": "E1V 1A1",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "47.008958",
-            "longitude": "-65.587482"
-          },
-          "@id": "https://scenesfrancophones.ca/id/10382"
-        },
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/37",
-          "name": "Carrefour communautaire Beausoleil",
-          "url": "https://scenesfrancophones.ca/diffuseurs/carrefour-communautaire-beausoleil"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "@id": "https://scenesfrancophones.ca/id/12843",
-            "url": "https://scenesfrancophones.ca/artistes/jay-scott",
-            "name": "Jay Scott"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/vince-lemire-la-bonne-place-16210",
         "name": "Vince Lemire - À la bonne place",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -94369,25 +94059,25 @@
         "@id": "https://scenesfrancophones.ca/id/16234",
         "location": {
           "@type": "Place",
-          "name": "Salle Multifonctionnelle Denis-Richard",
-          "url": "https://scenesfrancophones.ca/node/524",
+          "name": "Théâtre Richard-Denys",
+          "url": "https://scenesfrancophones.ca/node/502",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": [
-              "706",
+              "700",
               "rue Principale"
             ],
-            "addressLocality": "Petit-Rocher",
+            "addressLocality": "Neguac",
             "addressRegion": "NB",
-            "postalCode": "E8J 1V1",
+            "postalCode": "E9G 1N4",
             "addressCountry": "CA"
           },
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": "47.77321",
-            "longitude": "-65.71659"
+            "latitude": "47.24295",
+            "longitude": "-65.08009"
           },
-          "@id": "https://scenesfrancophones.ca/id/524"
+          "@id": "https://scenesfrancophones.ca/id/502"
         },
         "offers": {
           "@type": "Offer",
@@ -95290,6 +94980,13 @@
         "url": "https://scenesfrancophones.ca/spectacles/dominique-lalonde-16279",
         "name": "Dominique Lalonde",
         "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-11/00100sPORTRAIT_00100_BURST20191012135659500_COVER%20%281%29%20%281%29.jpg?itok=FfiSJ9Fu",
+          "width": "430",
+          "height": "430"
+        },
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "description": "Expérience d'atelier fondamental avec Dominique Lalonde - Mois national de l'histoire autochtone",
         "startDate": "2027-06-06T14:00:00-04:00",
@@ -95297,7 +94994,7 @@
         "@id": "https://scenesfrancophones.ca/id/16279",
         "location": {
           "@type": "Place",
-          "name": "Salle Rolland Desroches",
+          "name": "Salle Roland Desroches",
           "url": "https://scenesfrancophones.ca/node/1065",
           "address": {
             "@type": "PostalAddress",
@@ -95316,7 +95013,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://events.digibot.ca/event/9749/22961568",
+          "url": "https://lacle.ca/activite/experience-datelier-fondamental-avec-dominique-lalonde/",
           "availability": "https://schema.org/InStock"
         },
         "organizer": {
@@ -95775,6 +95472,134 @@
             "@id": "https://scenesfrancophones.ca/id/233",
             "url": "https://scenesfrancophones.ca/artistes/la-legende-de-calamity-jane",
             "name": "La légende de Calamity Jane"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-famille-basque-nouveau-spectacle-16299",
+        "name": "La Famille Basque - Nouveau spectacle",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "La famille Basque est de retour avec son tout nouveau spectacle!\r\n\r\nLa vie à Saint-Riboire est toujours aussi mouvementée. Bourline et Gapi rêvent d'un Noël tranquille, mais Tancrède a d'autres intentions. Ti-Gus se laissera-t-il entraîner dans ses aventures toujours aussi malhonnêtes? Odilon a réussi à vendre son vieux bazou et le bedeau essaye depuis deux ans de faire réparer la cloche de l'église au garage de Ti-Gus. Madame Pincette se fait héberger chez madame Ladébauche. Comment toutes ces aventures finiront-elles? C'est à voir!",
+        "startDate": "2027-01-15T19:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16299",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre Richard-Denys",
+          "url": "https://scenesfrancophones.ca/node/502",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "700",
+              "rue Principale"
+            ],
+            "addressLocality": "Neguac",
+            "addressRegion": "NB",
+            "postalCode": "E9G 1N4",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "47.24295",
+            "longitude": "-65.08009"
+          },
+          "@id": "https://scenesfrancophones.ca/id/502"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "scn.ticketacces.net",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/52",
+          "name": "Société culturelle Nigawouek",
+          "url": "https://scenesfrancophones.ca/diffuseurs/societe-culturelle-nigawouek"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/12251",
+            "url": "https://scenesfrancophones.ca/artistes/la-famille-basque",
+            "name": "La Famille Basque",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/yan-beaudregard-le-chien-show-16308",
+        "name": "Yan Beaudregard - Le chien Show",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-11/Chien-show.jpg?itok=B_HHXCCz",
+          "width": "430",
+          "height": "430"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Le Chien-Show avec Yan Beauregard, le magicien, et ses Magie-Chiens est un savoureux mélange d’agilité canine et de magie, parfait pour émerveiller toute la famille. Avec une touche d’humour, une pincée de folie, et une magie débordante, ce spectacle promet des moments à la fois hilarants et inoubliables. Pensé pour maximiser la participation du public, il ne se contente pas d’être regardé : petits et grands deviennent acteurs de cette expérience unique.",
+        "startDate": "2026-11-21T10:30:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16308",
+        "location": {
+          "@type": "Place",
+          "name": "École élémentaire La Source",
+          "url": "https://scenesfrancophones.ca/node/16305",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "70 Madelaine Dr",
+            "addressLocality": "Barrie",
+            "addressRegion": "ON",
+            "postalCode": "L4N 9T2",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "44.35184",
+            "longitude": "-79.64442"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16305"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://app193.digibotservices.ca/dbo/event.php?org=9749&event=74730609",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/88",
+          "name": "La Clé",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cle"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16306",
+            "url": "https://scenesfrancophones.ca/artistes/yan-beaudregard-1",
+            "name": "Yan Beaudregard",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
           }
         ]
       }
@@ -98250,7 +98075,7 @@
       {
         "@type": "Place",
         "url": "https://scenesfrancophones.ca/node/1065",
-        "name": "Salle Rolland Desroches",
+        "name": "Salle Roland Desroches",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "63 rue Main",
@@ -102676,6 +102501,54 @@
           "longitude": "-106.422071"
         },
         "@id": "https://scenesfrancophones.ca/id/16292"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16302",
+        "name": "École élémentaire La Source",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "70 Madelaine Dr",
+          "addressLocality": "Barrie",
+          "addressRegion": "ON",
+          "postalCode": "L4N 9T2",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "44.35184",
+          "longitude": "-79.64442"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16302"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16305",
+        "name": "École élémentaire La Source",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "70 Madelaine Dr",
+          "addressLocality": "Barrie",
+          "addressRegion": "ON",
+          "postalCode": "L4N 9T2",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "44.35184",
+          "longitude": "-79.64442"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16305"
       }
     ]
   },
