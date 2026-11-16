@@ -1888,7 +1888,7 @@
         "@type": "Person",
         "@id": "https://scenesfrancophones.ca/id/4120",
         "url": "https://scenesfrancophones.ca/artistes/sophie-dorleans",
-        "name": "Sophie d'Orléans"
+        "name": "Sophie D'Orléans"
       }
     ]
   },
@@ -7640,7 +7640,7 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "PerformingGroup",
+        "@type": "Person",
         "@id": "https://scenesfrancophones.ca/id/9982",
         "url": "https://scenesfrancophones.ca/artistes/monette",
         "name": "Monette"
@@ -14656,6 +14656,39 @@
         "@id": "https://scenesfrancophones.ca/id/16306",
         "url": "https://scenesfrancophones.ca/artistes/yan-beaudregard-1",
         "name": "Yan Beaudregard"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16313",
+        "url": "https://scenesfrancophones.ca/artistes/subvertige",
+        "name": "Subvertige"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://scenesfrancophones.ca/id/16315",
+        "url": "https://scenesfrancophones.ca/artistes/artist",
+        "name": "THE ARTIST"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16317",
+        "url": "https://scenesfrancophones.ca/artistes/luan-larobina",
+        "name": "Luan Larobina"
       }
     ]
   },
@@ -95609,6 +95642,562 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/celeste-levis-si-elle-16319",
+        "name": "Céleste Lévis - Si-elle",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Avec Si elle, son cinquième album à paraître à l’hiver 2026, Céleste Lévis revient sur scène avec un spectacle en formule full band qui dévoile toutes les dimensions de sa musique. Longtemps associée à la douceur des balades, elle propose ici une œuvre pop/rock audacieuse, enracinée, actuelle et à l’image d’une artiste qui prend pleinement sa place.\r\n\r\n Si elle raconte un cheminement. Celui d’une femme dans l’industrie musicale, d’une autrice-compositrice qui se redéfinit, d’une jeune mère qui trouve une nouvelle force. Pensé et peaufiné depuis 2021, cet album marque une transformation profond",
+        "startDate": "2026-11-28T19:30:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16319",
+        "location": {
+          "@type": "Place",
+          "name": "Conseil des Arts de Hearst",
+          "url": "https://scenesfrancophones.ca/node/1058",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "75",
+              "9e Rue",
+              "C.P. 2350"
+            ],
+            "addressLocality": "Hearst",
+            "addressRegion": "ON",
+            "postalCode": "P0L 1N0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.688018",
+            "longitude": "-83.666955"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1058"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/billets/hrt261127001",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/81",
+          "name": "Conseil des Arts de Hearst",
+          "url": "https://scenesfrancophones.ca/diffuseurs/conseil-des-arts-de-hearst"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/206",
+            "url": "https://scenesfrancophones.ca/artistes/celeste-levis",
+            "name": "Céleste Lévis"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-16321",
+        "name": "Damien Robitaille - Ultraviolet",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuosité entre les instruments et les styles musicaux.  Des refrains entraînants aux balades poignantes, il sait comment captiver son auditoire et créer une atmosphère où règnent la complicité et la bonne humeur.  Une expérience musicale à la fois intime et énergique.  Accompagné de ses talentueux musiciens, Damien vous transporte dans un tourbillon de joie et de bonne humeur, créant ainsi une ambiance festive où la musique et la convivialité se mêlent pour créer des instants de pur bonheur.\r\nMise en scène Laurent Paquin",
+        "startDate": "2026-11-25T19:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16321",
+        "location": {
+          "@type": "Place",
+          "name": "Salle Marcel Noël",
+          "url": "https://scenesfrancophones.ca/node/16320",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 O'Hara",
+            "addressLocality": "Stur",
+            "addressRegion": "ON",
+            "postalCode": "P1B 8Z4",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.254178",
+            "longitude": "-79.283518"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16320"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lescompagnons.org/evenements/calendrier/2026-11-25-damien-robitaille",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/8322",
+            "url": "https://scenesfrancophones.ca/artistes/damien-robitaille",
+            "name": "Damien Robitaille"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/claire-ness-16322",
+        "name": "Claire Ness",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Originaire du Yukon et mariée à un Acadien, Claire Ness raconte ses aventures à travers des chansons tendres, simples et parfois drôles. Sur scène, l'autrice-compositrice-interprète livre un « one-woman-show » francophone unique, teinté d'un charmant accent d'immersion. Seule à la guitare, elle navigue avec aisance entre folk, blues, jazz, et musique jeunesse, captivant par sa sincérité, son authenticité, et son sens de l'humour. Un univers attachant qui crée une connexion immédiate et véritable avec le public.",
+        "startDate": "2027-04-23T20:15:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16322",
+        "location": {
+          "@type": "Place",
+          "name": "L. J. Fortin",
+          "url": "https://scenesfrancophones.ca/node/1057",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "7",
+              "avenue Aurora"
+            ],
+            "addressLocality": "Kapuskasing",
+            "addressRegion": "ON",
+            "postalCode": "P5N 1J6",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.41927",
+            "longitude": "-82.429853"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1057"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.centredeloisirs.ca/products/claire-ness-2027-04-23",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/80",
+          "name": "Centre régional de Loisirs culturels de Kapuskasing",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-regional-de-loisirs-culturels-de-kapuskasing"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/7892",
+            "url": "https://scenesfrancophones.ca/artistes/claire-ness",
+            "name": "Claire Ness"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/michel-robichaud-rallumer-leffort-16323",
+        "name": "Michel Robichaud - Rallumer l'effort",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Pour son 3e spectacle, Michel Robichaud allie chansons, monologues et images projetées sur écran pour y présenter sa vision de la bébite humaine, à la fois empathique, chaotique, contradictoire et drôle à souhait, même dans des situations qui ne sont pas censées l’être.Accompagné de ses guitares et de ses machines à son, il propose d’entrer dans un moment de réflexion, de rires et d’échange dans lequel il est plutôt facile de passer du temps agréable, à moins d’être malcommode de métier.",
+        "startDate": "2027-04-23T20:15:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16323",
+        "location": {
+          "@type": "Place",
+          "name": "L. J. Fortin",
+          "url": "https://scenesfrancophones.ca/node/1057",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "7",
+              "avenue Aurora"
+            ],
+            "addressLocality": "Kapuskasing",
+            "addressRegion": "ON",
+            "postalCode": "P5N 1J6",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.41927",
+            "longitude": "-82.429853"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1057"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.centredeloisirs.ca/products/claire-ness-2027-04-23",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/80",
+          "name": "Centre régional de Loisirs culturels de Kapuskasing",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-regional-de-loisirs-culturels-de-kapuskasing"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/12854",
+            "url": "https://scenesfrancophones.ca/artistes/michel-robichaud",
+            "name": "Michel Robichaud"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/michel-robichaud-rallumer-leffort-16324",
+        "name": "Michel Robichaud - Rallumer l'effort",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Pour son 3e spectacle, Michel Robichaud allie chansons, monologues et images projetées sur écran pour y présenter sa vision de la bébite humaine, à la fois empathique, chaotique, contradictoire et drôle à souhait, même dans des situations qui ne sont pas censées l’être.Accompagné de ses guitares et de ses machines à son, il propose d’entrer dans un moment de réflexion, de rires et d’échange dans lequel il est plutôt facile de passer du temps agréable, à moins d’être malcommode de métier.",
+        "startDate": "2027-04-22T19:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16324",
+        "location": {
+          "@type": "Place",
+          "name": "Conseil des Arts de Hearst",
+          "url": "https://scenesfrancophones.ca/node/1058",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "75",
+              "9e Rue",
+              "C.P. 2350"
+            ],
+            "addressLocality": "Hearst",
+            "addressRegion": "ON",
+            "postalCode": "P0L 1N0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "49.688018",
+            "longitude": "-83.666955"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1058"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/billets/hrt270630002",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/81",
+          "name": "Conseil des Arts de Hearst",
+          "url": "https://scenesfrancophones.ca/diffuseurs/conseil-des-arts-de-hearst"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/12854",
+            "url": "https://scenesfrancophones.ca/artistes/michel-robichaud",
+            "name": "Michel Robichaud"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/creations-vivo-patenteuses-16325",
+        "name": "Créations In Vivo - PATENTEUSES",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Comédie musicale féministe, PATENTEUSES revisite avec humour le centenaire de La Patente, un ordre secret catholique masculin fondé en 1926 en Ontario français pour défendre le français entre hommes. Dans un style campy-country-pop, des femmes s’organisent autrement et transforment la tradition en fête collective, où elles font entendre leurs propres patentes. Entre cabaret rural, stand-up et satire politique, le spectacle célèbre une réécriture joyeuse, queer et intergénérationnelle du pouvoir. Parce qu’il est temps de faire du bruit autrement.",
+        "startDate": "2027-05-12T20:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16325",
+        "location": {
+          "@type": "Place",
+          "name": "Centre Capitol",
+          "url": "https://scenesfrancophones.ca/node/1055",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "150",
+              "rue Main E"
+            ],
+            "addressLocality": "North Bay",
+            "addressRegion": "ON",
+            "postalCode": "P1B 1A8",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.309849",
+            "longitude": "-79.463031"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1055"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lescompagnons.org/evenements/calendrier/2027-05-12-patenteuses",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Organization",
+            "@id": "https://scenesfrancophones.ca/id/210",
+            "url": "https://scenesfrancophones.ca/artistes/creations-vivo",
+            "name": "Créations In Vivo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/kristine-st-pierre-kristine-st-pierre-chansons-pour-noel-16327",
+        "name": "Kristine St-Pierre - Kristine St-Pierre: Chansons pour Noël",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Laissez-vous emporter par la magie des fêtes avec la voix de velours de l’artiste franco-ontarienne Kristine St-Pierre. Son spectacle Chansons pour Noël, à la fois chaleureux et festif, marie chansons entraînantes et moments touchants — une invitation parfaite pour célébrer l’hiver et la beauté (et bonté!) du temps des fêtes. Le spectacle s’adapte aussi bien à l’ambiance intime d’une salle de spectacle qu’à la féérie d’une scène extérieure lors des marchés de Noël. Peu importe le lieu, la magie opère à chaque note!",
+        "startDate": "2026-12-02T19:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16327",
+        "location": {
+          "@type": "Place",
+          "name": "Corbeil Four Seasons Club",
+          "url": "https://scenesfrancophones.ca/node/16326",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1482 rue Corbeil",
+            "addressLocality": "East Ferris",
+            "addressRegion": "ON",
+            "postalCode": "P0H 1H0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.241139",
+            "longitude": "-79.280289"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16326"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lescompagnons.org/evenements/calendrier/2026-12-02-kristine-st-pierre-corbeil",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/10056",
+            "url": "https://scenesfrancophones.ca/artistes/kristine-st-pierre",
+            "name": "Kristine St-Pierre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/kristine-st-pierre-kristine-st-pierre-chansons-pour-noel-16329",
+        "name": "Kristine St-Pierre - Kristine St-Pierre: Chansons pour Noël",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Laissez-vous emporter par la magie des fêtes avec la voix de velours de l’artiste franco-ontarienne Kristine St-Pierre. Son spectacle Chansons pour Noël, à la fois chaleureux et festif, marie chansons entraînantes et moments touchants — une invitation parfaite pour célébrer l’hiver et la beauté (et bonté!) du temps des fêtes. Le spectacle s’adapte aussi bien à l’ambiance intime d’une salle de spectacle qu’à la féérie d’une scène extérieure lors des marchés de Noël. Peu importe le lieu, la magie opère à chaque note!",
+        "startDate": "2026-12-03T20:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16329",
+        "location": {
+          "@type": "Place",
+          "name": "Shadfly House",
+          "url": "https://scenesfrancophones.ca/node/16328",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "151 rue Main Est",
+            "addressLocality": "North Bay",
+            "addressRegion": "ON",
+            "postalCode": "P1B 1A8",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.30989",
+            "longitude": "-79.462931"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16328"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lescompagnons.org/evenements/calendrier/2026-12-03-kristine-st-pierre-north-bay",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/10056",
+            "url": "https://scenesfrancophones.ca/artistes/kristine-st-pierre",
+            "name": "Kristine St-Pierre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/kristine-st-pierre-kristine-st-pierre-chansons-pour-noel-16331",
+        "name": "Kristine St-Pierre - Kristine St-Pierre: Chansons pour Noël",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Laissez-vous emporter par la magie des fêtes avec la voix de velours de l’artiste franco-ontarienne Kristine St-Pierre. Son spectacle Chansons pour Noël, à la fois chaleureux et festif, marie chansons entraînantes et moments touchants — une invitation parfaite pour célébrer l’hiver et la beauté (et bonté!) du temps des fêtes. Le spectacle s’adapte aussi bien à l’ambiance intime d’une salle de spectacle qu’à la féérie d’une scène extérieure lors des marchés de Noël. Peu importe le lieu, la magie opère à chaque note!",
+        "startDate": "2026-12-04T19:15:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16331",
+        "location": {
+          "@type": "Place",
+          "name": "Extérieur du Club Calumet",
+          "url": "https://scenesfrancophones.ca/node/16330",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "235 rue King",
+            "addressLocality": "Nipissing Ouest",
+            "addressRegion": "ON",
+            "postalCode": "P2B 1S1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.366703",
+            "longitude": "-79.930018"
+          },
+          "@id": "https://scenesfrancophones.ca/id/16330"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/10056",
+            "url": "https://scenesfrancophones.ca/artistes/kristine-st-pierre",
+            "name": "Kristine St-Pierre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/kristine-st-pierre-kristine-st-pierre-chansons-pour-noel-16332",
+        "name": "Kristine St-Pierre - Kristine St-Pierre: Chansons pour Noël",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Laissez-vous emporter par la magie des fêtes avec la voix de velours de l’artiste franco-ontarienne Kristine St-Pierre. Son spectacle Chansons pour Noël, à la fois chaleureux et festif, marie chansons entraînantes et moments touchants — une invitation parfaite pour célébrer l’hiver et la beauté (et bonté!) du temps des fêtes. Le spectacle s’adapte aussi bien à l’ambiance intime d’une salle de spectacle qu’à la féérie d’une scène extérieure lors des marchés de Noël. Peu importe le lieu, la magie opère à chaque note!",
+        "startDate": "2026-12-05T19:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16332",
+        "location": {
+          "@type": "Place",
+          "name": "Club Âge d'or Mattawa",
+          "url": "https://scenesfrancophones.ca/node/14715",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "464 Poplar St",
+            "addressLocality": "Mattawa",
+            "addressRegion": "ON",
+            "postalCode": "P0H 1V0",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.31476",
+            "longitude": "-78.701703"
+          },
+          "@id": "https://scenesfrancophones.ca/id/14715"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lescompagnons.org/evenements/calendrier/2026-12-05-kristine-st-pierre-mattawa",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/78",
+          "name": "Centre Culturel Les Compagnons des francs loisirs",
+          "url": "https://scenesfrancophones.ca/diffuseurs/centre-culturel-les-compagnons-des-francs-loisirs"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "@id": "https://scenesfrancophones.ca/id/10056",
+            "url": "https://scenesfrancophones.ca/artistes/kristine-st-pierre",
+            "name": "Kristine St-Pierre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Place",
         "url": "https://scenesfrancophones.ca/node/457",
         "name": "Atrium de l'ACFSJ",
@@ -102549,6 +103138,102 @@
           "longitude": "-79.64442"
         },
         "@id": "https://scenesfrancophones.ca/id/16305"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16320",
+        "name": "Salle Marcel Noël",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "219 O'Hara",
+          "addressLocality": "Stur",
+          "addressRegion": "ON",
+          "postalCode": "P1B 8Z4",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "46.254178",
+          "longitude": "-79.283518"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16320"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16326",
+        "name": "Corbeil Four Seasons Club",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1482 rue Corbeil",
+          "addressLocality": "East Ferris",
+          "addressRegion": "ON",
+          "postalCode": "P0H 1H0",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "46.241139",
+          "longitude": "-79.280289"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16326"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16328",
+        "name": "Shadfly House",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "151 rue Main Est",
+          "addressLocality": "North Bay",
+          "addressRegion": "ON",
+          "postalCode": "P1B 1A8",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "46.30989",
+          "longitude": "-79.462931"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16328"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "url": "https://scenesfrancophones.ca/node/16330",
+        "name": "Extérieur du Club Calumet",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "235 rue King",
+          "addressLocality": "Nipissing Ouest",
+          "addressRegion": "ON",
+          "postalCode": "P2B 1S1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "46.366703",
+          "longitude": "-79.930018"
+        },
+        "@id": "https://scenesfrancophones.ca/id/16330"
       }
     ]
   },
