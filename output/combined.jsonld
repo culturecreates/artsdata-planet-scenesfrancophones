@@ -14179,7 +14179,7 @@
         "@type": "Person",
         "@id": "https://scenesfrancophones.ca/id/16089",
         "url": "https://scenesfrancophones.ca/artistes/erick-nado",
-        "name": "Erick Nado"
+        "name": "ERICK NADO"
       }
     ]
   },
@@ -14190,7 +14190,7 @@
         "@type": "Person",
         "@id": "https://scenesfrancophones.ca/id/16091",
         "url": "https://scenesfrancophones.ca/artistes/erick-elektrik",
-        "name": "Erick Elektrik"
+        "name": "ERICK ELEKTRIK"
       }
     ]
   },
@@ -14689,6 +14689,103 @@
         "@id": "https://scenesfrancophones.ca/id/16317",
         "url": "https://scenesfrancophones.ca/artistes/luan-larobina",
         "name": "Luan Larobina"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16346",
+        "url": "https://scenesfrancophones.ca/artistes/vecaris-morata",
+        "name": "Vecaris Morata"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://scenesfrancophones.ca/id/16348",
+        "url": "https://scenesfrancophones.ca/artistes/theatre-fele",
+        "name": "Théâtre Fêlé"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16350",
+        "url": "https://scenesfrancophones.ca/artistes/veranda-0",
+        "name": "Veranda"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16355",
+        "url": "https://scenesfrancophones.ca/artistes/la-tournee-dhumour-des-rvf-2027",
+        "name": "La Tournée d’Humour des RVF 2027"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16358",
+        "url": "https://scenesfrancophones.ca/artistes/tina-hartt",
+        "name": "Tina Hartt"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16361",
+        "url": "https://scenesfrancophones.ca/artistes/laurent-bouillard-0",
+        "name": "Laurent Bouillard"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16365",
+        "url": "https://scenesfrancophones.ca/artistes/arleen-thibault",
+        "name": "Arleen Thibault"
       }
     ]
   },
@@ -96189,6 +96286,229 @@
             "@id": "https://scenesfrancophones.ca/id/10056",
             "url": "https://scenesfrancophones.ca/artistes/kristine-st-pierre",
             "name": "Kristine St-Pierre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/veranda-un-soir-de-veranda-16352",
+        "name": "Veranda - Un soir de Veranda",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Au loin on entend déjà résonner violon, guitare, mandoline, banjo et contrebasse : la fête bat son plein dans la véranda du groupe folk-country-bluegrass, un endroit chaleureux où l’on est bien à l’abri du temps.\r\n\r\nFort de plus de 250 spectacles d’un bout à l’autre du pays et en Europe, Veranda revient en force avec un tout nouveau spectacle qui vous fera vivre l’expérience énergisante et rassembleuse des bons vieux partys de cuisine.",
+        "startDate": "2027-02-26T19:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16352",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre de la Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/node/8107",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4800 Richard Road SW",
+            "addressLocality": "Calgary",
+            "addressRegion": "AB",
+            "postalCode": "T3E 6L1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.011173",
+            "longitude": "-114.123093"
+          },
+          "@id": "https://scenesfrancophones.ca/id/8107"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/billets/veranacalgary-2026?lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/136",
+          "name": "La Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cite-des-rocheuses"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16350",
+            "url": "https://scenesfrancophones.ca/artistes/veranda-0",
+            "name": "Veranda",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/la-tournee-dhumour-des-rvf-2027-httpslepointdeventecombilletsrvf27langfr-16357",
+        "name": "La Tournée d’Humour des RVF 2027 - https://lepointdevente.com/billets/rvf27?lang=fr",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "La Tournée d’Humour des RVF 2027\r\nCALGARY : LA TOURNÉE D’HUMOUR DES RENDEZ-VOUS DE LA FRANCOPHONIE EST DE RETOUR!\r\n\r\nÀ l’occasion de la 14e édition de la Tournée d’humour des Rendez-vous de la Francophonie, La Cité des Rocheuses vous invite à une grande soirée d’humour francophone le 12 mars 2027 à Calgary.\r\n\r\nPrésentée sous forme de gala, cette soirée rassemble cinq artistes aux styles complètement différents pour célébrer, dans le rire, toute la diversité de la francophonie canadienne.\r\n\r\nAu programme : Pierre-Luc Pomerleau, humoriste et imitateur redoutablement efficace; Erich Preach, humoriste et créateur bien connu notamment grâce au duo Aba & Preach; Charles-Antoine Des Granges, qui se démarque par son énergie, son sens de l’observation et ses histoires aussi originales qu’hilarantes; Isabelle Mercier, qui mélange avec audace stand-up, chanson et son savoureux personnage de Matante Luce; le tout animé par Coco Belliveau, humoriste acadienne multidisciplinaire à l’univers unique et à la répartie décapante.\r\n\r\nPierre-Luc Pomerleau\r\nD’une efficacité renversante, Pierre-Luc séduit grâce à son style analytique, sa répartie et son remarquable talent d’imitateur. Ses anecdotes, sa gestuelle et son sens du rythme transforment les situations du quotidien en moments d’humour rassembleurs dans lesquels le public se reconnaît facilement.\r\n\r\nErich Preach\r\nHumoriste, animateur, comédien et créateur de contenu, Erich multiplie les projets sur scène comme à l’écran. Membre du duo bilingue Aba & Preach, il rejoint également un vaste public sur YouTube, où la chaîne du duo compte plus de deux millions d’abonnés. Son expérience et sa présence scénique apportent une couleur bien particulière à cette tournée.\r\n\r\nCharles-Antoine Des Granges\r\nDiplômé de l’École nationale de l’humour, Charles-Antoine s’est d’abord fait remarquer sur les réseaux sociaux avant de multiplier les apparitions sur les scènes québécoises. Comédien, animateur et surtout humoriste, il se distingue par son aisance, son énergie et son regard original sur ce qui l’entoure.\r\n\r\nCoco Belliveau\r\nHumoriste multidisciplinaire acadienne du Nouveau-Brunswick, Coco se démarque par une façon bien à elle de raconter des histoires et d’aborder, avec intelligence et humour, des sujets parfois inattendus. Stand-up, narration, musique et improvisation nourrissent un univers artistique difficile à classer, mais impossible à oublier.\r\n\r\nIsabelle Mercier\r\nArtiste établie dans l’Ouest canadien, Isabelle propose un univers à la frontière de l’humour et de la musique. Avec son personnage de Matante Luce, cette auteure-compositrice-interprète mélange chanson, stand-up et humour sans détour. Après plusieurs concours et festivals de chanson au Canada, elle démontre qu’on peut avoir à la fois un compte SOCAN et beaucoup de choses à raconter sur scène.\r\n\r\nUne seule soirée. Cinq artistes. Cinq univers. Beaucoup de francophonie et, surtout, beaucoup de rires!",
+        "startDate": "2027-03-12T20:00:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16357",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre de la Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/node/8107",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4800 Richard Road SW",
+            "addressLocality": "Calgary",
+            "addressRegion": "AB",
+            "postalCode": "T3E 6L1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.011173",
+            "longitude": "-114.123093"
+          },
+          "@id": "https://scenesfrancophones.ca/id/8107"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/billets/rvf27?lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/136",
+          "name": "La Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cite-des-rocheuses"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/tina-hartt-tina-hartt-jazz-4-16360",
+        "name": "Tina Hartt - Tina Hartt, Jazz à 4",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Tina Hartt – Jazz à 4\r\n\r\nLaissez-vous emporter par l’élégance et la magie du jazz avec Tina Hartt – Jazz à 4 !\r\n\r\nPorté par la voix envoûtante de Tina Hartt et accompagné de trois musiciens talentueux, ce spectacle vous invite à plonger dans un univers musical riche en émotions, en rythmes et en complicité.\r\n\r\nEntre grands classiques du jazz, mélodies intemporelles et interprétations pleines de caractère, Jazz à 4 vous promet une soirée chaleureuse, raffinée et vibrante, où chaque note raconte une histoire.\r\n\r\nQue vous soyez amateur de jazz ou simplement à la recherche d’une belle expérience musicale, venez partager un moment unique dans une ambiance intimiste et festive.\r\n\r\nUne voix, quatre artistes, une passion commune : le jazz !\r\n\r\nRéservez vos billets dès maintenant et venez vivre une soirée musicale inoubliable avec Tina Hartt – Jazz à 4.",
+        "startDate": "2026-11-20T20:30:00-06:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16360",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre de la Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/node/8107",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4800 Richard Road SW",
+            "addressLocality": "Calgary",
+            "addressRegion": "AB",
+            "postalCode": "T3E 6L1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.011173",
+            "longitude": "-114.123093"
+          },
+          "@id": "https://scenesfrancophones.ca/id/8107"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "Aperçu (FR) https://lepointdevente.com/billets/tina-hart-2026?lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/136",
+          "name": "La Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cite-des-rocheuses"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16358",
+            "url": "https://scenesfrancophones.ca/artistes/tina-hartt",
+            "name": "Tina Hartt",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/laurent-bouillard-en-travers-16363",
+        "name": "Laurent Bouillard - En travers",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Synopsis\r\nSeul en scène profond, parfois déroutant et drôle.\r\nUn homme, loin de chez lui, raconte l'exil, questionne\r\nl'existence humaine, avec poésie et ironie.\r\nSon errance soulève des questionnements partagés\r\nsur l'identité, le rapport aux autres,\r\nle sentiment d'être loin de chez soi, même chez soi.\r\nUn type bien, qui inspire de l'empathie à son égard, perdu, \r\ncoincé entre un passé avec lequel il se débat, \r\ndont il essaye de s’éloigner et \r\nun présent dans lequel il se retrouve En Travers.\r\n_____________________________________________\r\nExtraits\r\n« Je ne suis pas d’ici, je suppose que je ne le serai jamais. »\r\n« Je crois bien que j'ai profité de la vie. J’ai en tête une nuit dans un\r\ncimetière avec Lauren. La lueur de ses dents au clair de lune, un gravier\r\nincrusté dans son coude. Lauren a souri. Plus de tonnerre, la lune \r\nsilencieuse. Je vous jure que c’est vrai. »\r\n« C’est pas mal les mots. Tu dis ce que tu as envie de dire, et au bout \r\ndu compte, leur magie opère. Tenez, par exemple : “ Restez assis.” Vous \r\nvoyez, ça marche ! Bon… c’était facile. Plus difficile : “ Soyez perdu à \r\njamais, vous, peuple magnifique et en travers, errant pour toujours dans \r\nla jungle du doute. ” Ça marche (un temps), ça marche. »\r\n« Ne vous perdez pas trop, pas trop longtemps. Ils arrêtent de vous \r\nchercher au bout d’un moment et même vous, vous oubliez que vous étiez \r\nchez vous quelque-part. »\r\nd'après \"Title and Deed\" de Will Eno\r\n_____________________________________________\r\nIels en parlent\r\n« une véritable performance de comédien, sur un texte arythmique et \r\ndéroutant mais qui nous fait voyager au pays des mots et des maux de \r\nnotre société essoufflée et esseulée. un texte digne des plus grands \r\ncomme Beckett, Hubert Selby Jr ou encore Faulkner qui savent si bien \r\ndéceler la poésie dans l'ordinaire de nos vies. »\r\nGilles Bouvier, directeur du Théâtre Le Poulailler",
+        "startDate": "2027-01-22T08:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16363",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre de la Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/node/8107",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4800 Richard Road SW",
+            "addressLocality": "Calgary",
+            "addressRegion": "AB",
+            "postalCode": "T3E 6L1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.011173",
+            "longitude": "-114.123093"
+          },
+          "@id": "https://scenesfrancophones.ca/id/8107"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/billets/en-travers-2027?lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/136",
+          "name": "La Cité des Rocheuses",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-cite-des-rocheuses"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16361",
+            "url": "https://scenesfrancophones.ca/artistes/laurent-bouillard-0",
+            "name": "Laurent Bouillard",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
           }
         ]
       }
