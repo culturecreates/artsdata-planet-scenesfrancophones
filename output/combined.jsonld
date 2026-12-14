@@ -1987,7 +1987,7 @@
         "@type": "PerformingGroup",
         "@id": "https://scenesfrancophones.ca/id/4132",
         "url": "https://scenesfrancophones.ca/artistes/la-patente",
-        "name": "La Patente"
+        "name": "LA PATENTE"
       }
     ]
   },
@@ -14786,6 +14786,38 @@
         "@id": "https://scenesfrancophones.ca/id/16365",
         "url": "https://scenesfrancophones.ca/artistes/arleen-thibault",
         "name": "Arleen Thibault"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16372",
+        "url": "https://scenesfrancophones.ca/artistes/latelier-dopera-udem",
+        "name": "L'Atelier d'opéra UdeM"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16379",
+        "url": "https://scenesfrancophones.ca/artistes/luc-leblanc",
+        "name": "Luc LeBlanc"
       }
     ]
   },
@@ -32645,7 +32677,7 @@
             "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/4132",
             "url": "https://scenesfrancophones.ca/artistes/la-patente",
-            "name": "La Patente"
+            "name": "LA PATENTE"
           }
         ]
       }
@@ -32709,7 +32741,7 @@
             "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/4132",
             "url": "https://scenesfrancophones.ca/artistes/la-patente",
-            "name": "La Patente"
+            "name": "LA PATENTE"
           }
         ]
       }
@@ -32771,7 +32803,7 @@
             "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/4132",
             "url": "https://scenesfrancophones.ca/artistes/la-patente",
-            "name": "La Patente"
+            "name": "LA PATENTE"
           }
         ]
       }
@@ -32833,7 +32865,7 @@
             "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/4132",
             "url": "https://scenesfrancophones.ca/artistes/la-patente",
-            "name": "La Patente"
+            "name": "LA PATENTE"
           }
         ]
       }
@@ -33576,7 +33608,7 @@
             "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/4132",
             "url": "https://scenesfrancophones.ca/artistes/la-patente",
-            "name": "La Patente"
+            "name": "LA PATENTE"
           }
         ]
       }
@@ -78007,58 +78039,6 @@
     "@graph": [
       {
         "@type": "Event",
-        "url": "https://scenesfrancophones.ca/spectacles/lou-adriane-cassidy-triste-animal-13581",
-        "name": "Lou-Adriane Cassidy - Triste Animal",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "startDate": "2026-11-19T19:30:00-04:00",
-        "isAccessibleForFree": "True",
-        "@id": "https://scenesfrancophones.ca/id/13581",
-        "location": {
-          "@type": "Place",
-          "name": "Théâtre Capitol",
-          "url": "https://scenesfrancophones.ca/node/509",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": [
-              "811",
-              "rue Main"
-            ],
-            "addressLocality": "Moncton",
-            "addressRegion": "NB",
-            "postalCode": "E1C 1G1",
-            "addressCountry": "CA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "46.088338",
-            "longitude": "-64.779037"
-          },
-          "@id": "https://scenesfrancophones.ca/id/509"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://capitol.nb.ca/fr/spectacles-et-billets/lou-adriane-cassidy",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "@id": "https://scenesfrancophones.ca/id/56",
-          "name": "Théâtre Capitol",
-          "url": "https://scenesfrancophones.ca/diffuseurs/theatre-capitol"
-        },
-        "performer": {
-          "@type": "PerformingGroup",
-          "@id": "https://scenesfrancophones.ca/id/"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/mariana-mazza-foie-gras-13585",
         "name": "Mariana Mazza - Foie Gras",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -96504,6 +96484,261 @@
             "@id": "https://scenesfrancophones.ca/id/16361",
             "url": "https://scenesfrancophones.ca/artistes/laurent-bouillard-0",
             "name": "Laurent Bouillard",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16374",
+        "name": "L'atelier d'opéra de l'Université de Moncton - Orphée aux enfers",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "L'Atelier d'opéra de l'Université de Moncton vous invite à découvrir Orphée aux enfers, une opérette pétillante et satirique de Jacques Offenbach, présentée les 16 et 17 janvier au Théâtre Capitol.\r\n\r\nCréée en 1858 au Théâtre des Bouffes-Parisiens, cette œuvre revisite avec audace le célèbre mythe grec d'Orphée et Eurydice, en le détournant pour en faire une satire mordante de la société et de ses conventions. Offenbach mise sur ses ingrédients les plus irrésistibles : humour, musique entraînante et mélodies accrocheuses. Entre intrigues amoureuses, querelles divines et situations rocambolesques, les dieux de l'Olympe se retrouvent plongés dans une aventure aussi chaotique que réjouissante.\r\n\r\nPortée par les étudiant·es de l'Atelier d'opéra de l'Université de Moncton, cette production promet un spectacle vivant, coloré et divertissant, où musique, théâtre et humour se rencontrent pour faire revivre l'esprit irrésistible d'Offenbach.\r\n\r\nAvec ses mélodies irrésistiblement entraînantes, ses airs mémorables et son célèbre galop infernal, Orphée aux enfers promet de vous laisser quelques vers d'oreille bien après le rideau final.\r\n\r\nVenez célébrer le talent de la relève lyrique et laissez-vous entraîner dans l'univers déjanté d'Orphée aux enfers!",
+        "startDate": "2027-01-16T19:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16374",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/node/509",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "811",
+              "rue Main"
+            ],
+            "addressLocality": "Moncton",
+            "addressRegion": "NB",
+            "postalCode": "E1C 1G1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.088338",
+            "longitude": "-64.779037"
+          },
+          "@id": "https://scenesfrancophones.ca/id/509"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://capitol.nb.ca/fr/spectacles-et-billets/latelier-dopera-de-luniversite-de-moncton-2027",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/56",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/diffuseurs/theatre-capitol"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/12278",
+            "url": "https://scenesfrancophones.ca/artistes/latelier-dopera-de-luniversite-de-moncton",
+            "name": "L'atelier d'opéra de l'Université de Moncton",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16376",
+        "name": "L'atelier d'opéra de l'Université de Moncton - Orphée aux enfers",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "L'Atelier d'opéra de l'Université de Moncton vous invite à découvrir Orphée aux enfers, une opérette pétillante et satirique de Jacques Offenbach, présentée les 16 et 17 janvier au Théâtre Capitol.\r\n\r\nCréée en 1858 au Théâtre des Bouffes-Parisiens, cette œuvre revisite avec audace le célèbre mythe grec d'Orphée et Eurydice, en le détournant pour en faire une satire mordante de la société et de ses conventions. Offenbach mise sur ses ingrédients les plus irrésistibles : humour, musique entraînante et mélodies accrocheuses. Entre intrigues amoureuses, querelles divines et situations rocambolesques, les dieux de l'Olympe se retrouvent plongés dans une aventure aussi chaotique que réjouissante.\r\n\r\nPortée par les étudiant·es de l'Atelier d'opéra de l'Université de Moncton, cette production promet un spectacle vivant, coloré et divertissant, où musique, théâtre et humour se rencontrent pour faire revivre l'esprit irrésistible d'Offenbach.\r\n\r\nAvec ses mélodies irrésistiblement entraînantes, ses airs mémorables et son célèbre galop infernal, Orphée aux enfers promet de vous laisser quelques vers d'oreille bien après le rideau final.\r\n\r\nVenez célébrer le talent de la relève lyrique et laissez-vous entraîner dans l'univers déjanté d'Orphée aux enfers!",
+        "startDate": "2027-01-17T14:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16376",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/node/509",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "811",
+              "rue Main"
+            ],
+            "addressLocality": "Moncton",
+            "addressRegion": "NB",
+            "postalCode": "E1C 1G1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.088338",
+            "longitude": "-64.779037"
+          },
+          "@id": "https://scenesfrancophones.ca/id/509"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://capitol.nb.ca/fr/spectacles-et-billets/latelier-dopera-de-luniversite-de-moncton-2027",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/56",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/diffuseurs/theatre-capitol"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/12278",
+            "url": "https://scenesfrancophones.ca/artistes/latelier-dopera-de-luniversite-de-moncton",
+            "name": "L'atelier d'opéra de l'Université de Moncton",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/le-gala-des-rendez-vous-de-la-francophonie-16378",
+        "name": "Le Gala des Rendez-vous de la Francophonie",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "image": {
+          "@type": "ImageObject",
+          "representativeOfPage": "True",
+          "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2026-12/2027%20%28648%20x%201100%20px%29.png?itok=aDqVNorn",
+          "width": "430",
+          "height": "430"
+        },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Toujours accueilli chaleureusement, ce gala présente une vitrine pour les humoristes de la scène acadienne et québécoise. Coco Belliveau, Pierre-Luc Pomerleau, Charles-Antoine Des Granges et Erich Preach sont en vedette.",
+        "startDate": "2027-01-22T19:30:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16378",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/node/509",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "811",
+              "rue Main"
+            ],
+            "addressLocality": "Moncton",
+            "addressRegion": "NB",
+            "postalCode": "E1C 1G1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.088338",
+            "longitude": "-64.779037"
+          },
+          "@id": "https://scenesfrancophones.ca/id/509"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://capitol.nb.ca/fr/spectacles-et-billets/le-gala-des-rendez-vous-de-la-francophonie-2027",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/56",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/diffuseurs/theatre-capitol"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/12282",
+            "url": "https://scenesfrancophones.ca/artistes/le-gala-des-rendez-vous-de-la-francophonie",
+            "name": "Le Gala des Rendez-vous de la Francophonie",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/luc-leblanc-moitie-fou-16381",
+        "name": "Luc LeBlanc - À Moitié Fou",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Luc LeBlanc revient sur scène avec son troisième one-man-show, À Moitié fou! Un voyage hilarant dans la tête d'un humoriste pas tout à fait comme les autres... Entre peurs, tocs et petites bébittes du quotidien, il se dévoile sans filtre. Un regard à la fois lucide et éclaté sur la vie, l'âge et ses absurdités. Préparez-vous à rire (et peut-être à vous reconnaître un peu... trop)!",
+        "startDate": "2027-01-23T19:30:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16381",
+        "location": {
+          "@type": "Place",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/node/509",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": [
+              "811",
+              "rue Main"
+            ],
+            "addressLocality": "Moncton",
+            "addressRegion": "NB",
+            "postalCode": "E1C 1G1",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.088338",
+            "longitude": "-64.779037"
+          },
+          "@id": "https://scenesfrancophones.ca/id/509"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://capitol.nb.ca/fr/spectacles-et-billets/luc-leblanc-a-moitie-fou",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/56",
+          "name": "Théâtre Capitol",
+          "url": "https://scenesfrancophones.ca/diffuseurs/theatre-capitol"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16379",
+            "url": "https://scenesfrancophones.ca/artistes/luc-leblanc",
+            "name": "Luc LeBlanc",
             "schema_organization_additional_type": [
               "http://dbpedia.org/ontology/Agent",
               "http://xmlns.com/foaf/0.1/Agent",
