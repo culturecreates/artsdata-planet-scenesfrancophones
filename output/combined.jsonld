@@ -6927,12 +6927,7 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Thing",
-        "additionalType": [
-          "http://dbpedia.org/ontology/Agent",
-          "http://xmlns.com/foaf/0.1/Agent",
-          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-        ],
+        "@type": "PerformingGroup",
         "@id": "https://scenesfrancophones.ca/id/9245",
         "url": "https://scenesfrancophones.ca/artistes/buscadero",
         "name": "Buscadero"
@@ -10074,12 +10069,7 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Thing",
-        "additionalType": [
-          "http://dbpedia.org/ontology/Agent",
-          "http://xmlns.com/foaf/0.1/Agent",
-          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-        ],
+        "@type": "Person",
         "@id": "https://scenesfrancophones.ca/id/12144",
         "url": "https://scenesfrancophones.ca/artistes/audrey-gaussiran",
         "name": "Audrey Gaussiran"
@@ -10517,10 +10507,10 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Person",
+        "@type": "Organization",
         "@id": "https://scenesfrancophones.ca/id/12360",
         "url": "https://scenesfrancophones.ca/artistes/participiano-samajam",
-        "name": "PARTICIPIANO ✩ SAMAJAM"
+        "name": "ParticiPiano ✩ SAMAJAM"
       }
     ]
   },
@@ -14818,6 +14808,93 @@
         "@id": "https://scenesfrancophones.ca/id/16379",
         "url": "https://scenesfrancophones.ca/artistes/luc-leblanc",
         "name": "Luc LeBlanc"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://scenesfrancophones.ca/id/16398",
+        "url": "https://scenesfrancophones.ca/artistes/theatre-du-double-signe",
+        "name": "Théâtre du Double signe"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://scenesfrancophones.ca/id/16401",
+        "url": "https://scenesfrancophones.ca/artistes/la-otra-orilla-myriam-allard-hedi-graja",
+        "name": "La Otra Orilla | Myriam Allard & Hedi Graja"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16403",
+        "url": "https://scenesfrancophones.ca/artistes/valerie-poisson",
+        "name": "Valérie Poisson"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PerformingGroup",
+        "@id": "https://scenesfrancophones.ca/id/16405",
+        "url": "https://scenesfrancophones.ca/artistes/le-touski-orkestar",
+        "name": "Le Touski Orkestar"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16416",
+        "url": "https://scenesfrancophones.ca/artistes/martin-petit-0",
+        "name": "Martin Petit"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Thing",
+        "additionalType": [
+          "http://dbpedia.org/ontology/Agent",
+          "http://xmlns.com/foaf/0.1/Agent",
+          "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+        ],
+        "@id": "https://scenesfrancophones.ca/id/16419",
+        "url": "https://scenesfrancophones.ca/artistes/cathy-gauthier-0",
+        "name": "Cathy Gauthier"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://scenesfrancophones.ca/id/16423",
+        "url": "https://scenesfrancophones.ca/artistes/tevet-sela-mike-downes",
+        "name": "Tevet Sela & Mike Downes"
       }
     ]
   },
@@ -23789,7 +23866,7 @@
       {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/ferline-regis-4150",
-        "name": "Ferline Regis  - Hier est parti",
+        "name": "Ferline Regis - Hier est parti",
         "eventStatus": "https://schema.org/EventScheduled",
         "image": {
           "@type": "ImageObject",
@@ -23847,7 +23924,7 @@
       {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/ferline-regis-4151",
-        "name": "Ferline Regis  - Hier est parti",
+        "name": "Ferline Regis - Hier est parti",
         "eventStatus": "https://schema.org/EventScheduled",
         "image": {
           "@type": "ImageObject",
@@ -23910,7 +23987,7 @@
       {
         "@type": "Event",
         "url": "https://scenesfrancophones.ca/spectacles/ferline-regis-4152",
-        "name": "Ferline Regis  - Hier est parti",
+        "name": "Ferline Regis - Hier est parti",
         "eventStatus": "https://schema.org/EventScheduled",
         "image": {
           "@type": "ImageObject",
@@ -49649,10 +49726,11 @@
           "representativeOfPage": "True",
           "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2025-07/Image%209.jpeg?itok=PflZBhcZ",
           "width": "430",
-          "height": "430"
+          "height": "430",
+          "creditText": "Mylène Desbiens Harrison"
         },
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Un nouveau groupe de musique BUSCADERO, émerge de la scène artistique offrant une prise moderniste sur la musique country. Fondé par quatre musiciens talentueux, Brandon Girouard, Maxime Renaud, Noah Rivard et Martin Rocheleau ce quatuor dégage une énergie exceptionnelle sur la scène. Leurs rythmes entraînants, sons distinctifs et paroles évocatrices vous réservent une soirée inoubliable, avec l'avenir prometteur devant eux, BUSCADERO continue de repousser les frontières de la musique country.",
+        "description": "Avec « Le country en parallèle », Buscadero vous invite à célébrer le country dans toute sa richesse! Au rendez-vous : les compositions originales du groupe, les grands succès country d’hier à aujourd’hui et une bonne dose de plaisir, le tout dans un spectacle bilingue. À chaque représentation, des invités spéciaux se joignent à Buscadero pour partager la scène et ajouter leur couleur à cette rencontre musicale unique. Parce que le country, ça se partage!",
         "startDate": "2024-09-13T20:00:00-04:00",
         "isAccessibleForFree": "True",
         "@id": "https://scenesfrancophones.ca/id/9247",
@@ -49690,15 +49768,10 @@
         },
         "performer": [
           {
-            "@type": "Thing",
+            "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/9245",
             "url": "https://scenesfrancophones.ca/artistes/buscadero",
-            "name": "Buscadero",
-            "schema_organization_additional_type": [
-              "http://dbpedia.org/ontology/Agent",
-              "http://xmlns.com/foaf/0.1/Agent",
-              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-            ]
+            "name": "Buscadero"
           }
         ]
       }
@@ -51285,10 +51358,11 @@
           "representativeOfPage": "True",
           "url": "https://scenesfrancophones.ca/sites/default/files/styles/thumbnail_430/public/2025-07/Image%209_0.jpeg?itok=tG392Bca",
           "width": "430",
-          "height": "430"
+          "height": "430",
+          "creditText": "Mylène Desbiens Harrison"
         },
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "Un nouveau groupe de musique BUSCADERO, émerge de la scène artistique offrant une prise moderniste sur la musique country. Fondé par quatre musiciens talentueux, Brandon Girouard, Maxime Renaud, Noah Rivard et Martin Rocheleau ce quatuor dégage une énergie exceptionnelle sur la scène. Leurs rythmes entraînants, sons distinctifs et paroles évocatrices vous réservent une soirée inoubliable, avec l'avenir prometteur devant eux, BUSCADERO continue de repousser les frontières de la musique country.",
+        "description": "Avec « Le country en parallèle », Buscadero vous invite à célébrer le country dans toute sa richesse! Au rendez-vous : les compositions originales du groupe, les grands succès country d’hier à aujourd’hui et une bonne dose de plaisir, le tout dans un spectacle bilingue. À chaque représentation, des invités spéciaux se joignent à Buscadero pour partager la scène et ajouter leur couleur à cette rencontre musicale unique. Parce que le country, ça se partage!",
         "startDate": "2026-05-30T20:00:00-04:00",
         "isAccessibleForFree": "True",
         "@id": "https://scenesfrancophones.ca/id/10034",
@@ -51327,15 +51401,10 @@
         },
         "performer": [
           {
-            "@type": "Thing",
+            "@type": "PerformingGroup",
             "@id": "https://scenesfrancophones.ca/id/9245",
             "url": "https://scenesfrancophones.ca/artistes/buscadero",
-            "name": "Buscadero",
-            "schema_organization_additional_type": [
-              "http://dbpedia.org/ontology/Agent",
-              "http://xmlns.com/foaf/0.1/Agent",
-              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-            ]
+            "name": "Buscadero"
           }
         ]
       }
@@ -69047,7 +69116,7 @@
         "name": "Audrey Gaussiran - MOSAÏCO",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "description": "MOSAÏCO allie danse et numérique pour explorer la richesse de l’identité plurielle. Quels héritages nous transmettent nos origines familiales et les territoires qui nous ont façonnés ? Cette création chorégraphique propose une méditation profonde sur la construction identitaire, tissée à la fois par les mouvements et les visuels.\r\n\r\nFlamenco, gigue, danses africaines, latines et urbaines se conjuguent pour honorer les racines diverses qui nourrissent notre société métissée. Sur scène, cinq danseurs, issus principalement de la diversité culturelle, incarnent cette thématique à travers un langage gestuel rythmé et métissé.Leurs mouvements influencent une projection numérique réactive en arrière-plan : une mosaïque texturée prend vie, se transforme et se décompose au gré des gestes des interprètes. Des textes poétiques viennent ponctuer la pièce, invitant le spectateur à plonger dans cette réflexion introspective qui a nourri le processus créatif.\r\n\r\nMOSAÏCO s’impose ainsi comme une œuvre embrassant la diversité culturelle, unissant différentes disciplines et esthétiques artistiques.",
+        "description": "Flamenco, gigue, danse africaine, latine et urbaine se rencontrent pour célébrer la diversité de notre société. MOSAÏCO allie danse et projections numériques colorées qui réagissent aux mouvements des cinq danseurs sur scène. Une réflexion profonde sur l’identité complexe de notre société multiculturelle, enrichie par les personnes issues de l’immigration.",
         "startDate": "2025-11-28T19:00:00-07:00",
         "isAccessibleForFree": "True",
         "@id": "https://scenesfrancophones.ca/id/12146",
@@ -69083,15 +69152,10 @@
         },
         "performer": [
           {
-            "@type": "Thing",
+            "@type": "Person",
             "@id": "https://scenesfrancophones.ca/id/12144",
             "url": "https://scenesfrancophones.ca/artistes/audrey-gaussiran",
-            "name": "Audrey Gaussiran",
-            "schema_organization_additional_type": [
-              "http://dbpedia.org/ontology/Agent",
-              "http://xmlns.com/foaf/0.1/Agent",
-              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
-            ]
+            "name": "Audrey Gaussiran"
           }
         ]
       }
@@ -96739,6 +96803,124 @@
             "@id": "https://scenesfrancophones.ca/id/16379",
             "url": "https://scenesfrancophones.ca/artistes/luc-leblanc",
             "name": "Luc LeBlanc",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/martin-petit-un-monde-meilleur-16418",
+        "name": "Martin Petit - Un monde meilleur",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "Martin Petit impressionne par la diversité de son talent. Humoriste, animateur, comédien, chroniqueur et auteur, il se démarque autant à la télévision et à la radio que sur scène.\r\n\r\nFigure incontournable des Galas Juste pour rire depuis plus de 15 ans, Martin a remporté 8 prix Olivier pour ses trois One Man Show, dont ceux du Spectacle et de l’Auteur de l’année. Il a également reçu un Félix du meilleur spectacle, ainsi que plusieurs distinctions internationales en Suisse et en Belgique.\r\n\r\nReconnu pour son talent d’animateur, il a notamment animé à plusieurs reprises le Gala Les Olivier, le Gala Paris fait sa comédie et le Gala de la 400e de Québec, attirant jusqu’à 1,5 million de téléspectateurs.\r\n\r\nEn 2011, il cosigne avec Ken Scott le scénario du film Starbuck, en plus de poursuivre ses activités de création et de direction artistique. Une carrière riche, menée avec humour, passion et une bonne dose d’autodérision.",
+        "startDate": "2027-02-06T20:00:00-05:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16418",
+        "location": {
+          "@type": "Place",
+          "name": "Place des Arts",
+          "url": "https://scenesfrancophones.ca/node/1059",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "27 Larch St",
+            "addressLocality": "Sudbury",
+            "addressRegion": "ON",
+            "postalCode": "P3E 1B7",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.491193",
+            "longitude": "-80.995528"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1059"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/?q=Slague&lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/82",
+          "name": "La Slague du Carrefour francophone de Sudbury",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-slague-du-carrefour-francophone-de-sudbury"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16416",
+            "url": "https://scenesfrancophones.ca/artistes/martin-petit-0",
+            "name": "Martin Petit",
+            "schema_organization_additional_type": [
+              "http://dbpedia.org/ontology/Agent",
+              "http://xmlns.com/foaf/0.1/Agent",
+              "http://www.cidoc-crm.org/cidoc-crm/E39_Actor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Event",
+        "url": "https://scenesfrancophones.ca/spectacles/cathy-gauthier-humaine-16421",
+        "name": "Cathy Gauthier - Humaine",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": "On l’a connue intense, flamboyante, sans filtre. Aujourd’hui, Cathy Gauthier revient avec ce nouveau spectacle dans lequel elle se dévoile comme jamais auparavant. Derrière l’image de la femme forte se cache une femme ultra-sensible, une mère, une amoureuse, une battante mais surtout une humaine.\r\n\r\nAvec son sens du punch incomparable et une sincérité désarmante, elle explore le poids des attentes, la quête d'équilibre et le courage d’être soi.\r\n\r\nPlus sensible. Plus assumée. Toujours hilarante.",
+        "startDate": "2027-05-09T20:00:00-04:00",
+        "isAccessibleForFree": "True",
+        "@id": "https://scenesfrancophones.ca/id/16421",
+        "location": {
+          "@type": "Place",
+          "name": "Place des Arts",
+          "url": "https://scenesfrancophones.ca/node/1059",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "27 Larch St",
+            "addressLocality": "Sudbury",
+            "addressRegion": "ON",
+            "postalCode": "P3E 1B7",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.491193",
+            "longitude": "-80.995528"
+          },
+          "@id": "https://scenesfrancophones.ca/id/1059"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://lepointdevente.com/?q=Slague&lang=fr",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://scenesfrancophones.ca/id/82",
+          "name": "La Slague du Carrefour francophone de Sudbury",
+          "url": "https://scenesfrancophones.ca/diffuseurs/la-slague-du-carrefour-francophone-de-sudbury"
+        },
+        "performer": [
+          {
+            "@type": "Thing",
+            "@id": "https://scenesfrancophones.ca/id/16419",
+            "url": "https://scenesfrancophones.ca/artistes/cathy-gauthier-0",
+            "name": "Cathy Gauthier",
             "schema_organization_additional_type": [
               "http://dbpedia.org/ontology/Agent",
               "http://xmlns.com/foaf/0.1/Agent",
